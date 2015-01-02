@@ -1,4 +1,3 @@
-# Adding support for mod added Armors
 The same as weapons, just there is no `Armor Type`.
 
 ## Notes
