@@ -1,3 +1,4 @@
+[Translation Table](https://docs.google.com/spreadsheets/d/1v5HV69qducpNrxUz_4o32UJsmq8PcYkl2pez1A3_Ffo/edit#gid=0)
 This file defined the text that Patchus Maximus outputs for things such as item names and descriptions. It's
 important for translators mainly.
 
