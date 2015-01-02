@@ -41,7 +41,7 @@ What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*n1. Th
 
 6. Do this for each weapon in the mod.
 
-## A few shortcuts, tips and tricks
+## Tips
 Using EDID for exclusions is almost always easier than using item names. Most modders will use custiom EDID prefixes for every record in there mods, mine all use `Raul_Weap_` for weapons. Using that all items in the mod can easily be excluded with just 1-2 entries instead of dozens. This will also help keep the file size down and speed up parsing.
 ***
 ### Notes
