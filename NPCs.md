@@ -2,7 +2,7 @@ To make a lot of its mechanics work, PaMa adds a couple of spells and perks to N
 
 These are all passive - PaMa does not replace ASIS!
 
-The file is short, and I sincerely hop it stays that way.
+The file is short, and I sincerely hope it stays that way.
 
     <npc_exclusions> 
 		<npc_exclusion_name>NO TEXT</npc_exclusion_name>
