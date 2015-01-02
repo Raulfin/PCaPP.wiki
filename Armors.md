@@ -1,0 +1,1 @@
+The same as weapons, just there is no `Armor Type`.
