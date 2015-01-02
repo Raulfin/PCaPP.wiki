@@ -1,4 +1,3 @@
-# Adding support for mod added Weapons
 To add support for a weapon, the following information is needed.
 
 1. Weapon Name.
