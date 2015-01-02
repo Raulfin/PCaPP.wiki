@@ -32,7 +32,7 @@ With that info open `Weapons.xml`.
 			<target>NAME</target>
 			<type>CONTAINS</type>
 		</exclusion>
-What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*r1. The `<text>` is what the `<target>` checks for, and the `<type>` is how it is checked. `<type>` can be either `CONTAINS`, `STARTSWITH`, `EQUALS` or `EQUALS_IGNORECASE`.
+What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*n1. The `<text>` is what the `<target>` checks for, and the `<type>` is how it is checked. `<type>` can be either `CONTAINS`, `STARTSWITH`, `EQUALS` or `EQUALS_IGNORECASE`.
 
 
 4. If #5 or #8 is false and #6 or #7 is true, open `Enchanting.xml` and create an entry in `enchantment_weapon_exclusions`
@@ -44,5 +44,5 @@ What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*r1. Th
 ## A few shortcuts, tips and tricks
 Using EDID for exclusions is almost always easier than using item names. Most modders will use custiom EDID prefixes for every record in there mods, mine all use `Raul_Weap_` for weapons. Using that all items in the mod can easily be excluded with just 1-2 entries instead of dozens. This will also help keep the file size down and speed up parsing.
 ***
-### References
-**r1**`FORMID` is extremely rare and should almost never be used, I only use it for 1 item and only because the item had to be excluded and the name was the same as a common weapon.
+### Notes
+**n1**`FORMID` is extremely rare and should almost never be used, I only use it for 1 item and only because the item had to be excluded and the name was the same as a common weapon.
