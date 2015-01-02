@@ -11,7 +11,7 @@ To add support for a weapon, the following information is needed.
 8. Should random enchanted versions be made. Hero = False, Alternate = True
 9. Should it be distributed. Hero = False, Alternate = True
 
-With that info open Weapons.xml.
+With that info open `Weapons.xml`.
 
 1. Create an entry in `weapon_material_bindings`;
 
@@ -32,9 +32,17 @@ With that info open Weapons.xml.
 			<target>NAME</target>
 			<type>CONTAINS</type>
 		</exclusion>
-What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*. The `<text>` is what the `<target>` checks for, and the `<type>` is how it is checked. `<type>` can be either `CONTAINS`, `STARTSWITH`, `EQUALS` or `EQUALS_IGNORECASE`.
-*`FORMID` is extremely rare and should almost never be used, I only use it for 1 item and only because the item had to be excluded and the name was the same as a common weapon.
+What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*r1. The `<text>` is what the `<target>` checks for, and the `<type>` is how it is checked. `<type>` can be either `CONTAINS`, `STARTSWITH`, `EQUALS` or `EQUALS_IGNORECASE`.
 
-4. If #5 or #8 is false and #6 or #7 is true, open Enchanting.xml and create an entry in `enchantment_weapon_exclusions`
 
-5. If #9 is false open LeveledLists.xml and create an entry in `distribution_exclusions_weapon`. If the item is enchanted put it in the `distribution_exclusions_weapon_enchanted` section, otherwise put it in the `distribution_exclusions_weapon_regular` section.
+4. If #5 or #8 is false and #6 or #7 is true, open `Enchanting.xml` and create an entry in `enchantment_weapon_exclusions`
+
+5. If #9 is false open `LeveledLists.xml` and create an entry in `distribution_exclusions_weapon`. If the item is enchanted put it in the `distribution_exclusions_weapon_enchanted` section, otherwise put it in the `distribution_exclusions_weapon_regular` section.
+
+6. Do this for each weapon in the mod.
+
+A few shortcuts, tips and tricks;  
+Using EDID for exclusions is almost always easier than using item names. Most modders will use custiom EDID prefixes for every record in there mods, mine all use `Raul_Weap_` for weapons. Using that all items in the mod can easily be excluded with just 1-2 entries instead of dozens. This will also help keep the file size down and speed up parsing.
+
+***
+**r1**`FORMID` is extremely rare and should almost never be used, I only use it for 1 item and only because the item had to be excluded and the name was the same as a common weapon.
