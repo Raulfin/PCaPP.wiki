@@ -24,14 +24,14 @@ With that info open `Weapons.xml`.
 			<identifier>Weapon Type</identifier>
 			<substring>Weapon Name</substring>
 		</binding>
-3.`n1` If #5, #6 or #7 is true, create an entry in `reforge_exclusions`;
+3.`*n1` If #5, #6 or #7 is true, create an entry in `reforge_exclusions`;
 
 		<exclusion>
 			<text>Info</text>
 			<target>NAME</target>
 			<type>CONTAINS</type>
 		</exclusion>
-What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*`n2`. The `<text>` is what the `<target>` checks for, and the `<type>` is how it is checked. `<type>` can be either;
+What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID``*n2`. The `<text>` is what the `<target>` checks for, and the `<type>` is how it is checked. `<type>` can be either;
 * `CONTAINS` - If the `text` is matched anywhere in the `target` the exclusion is true.
 * `STARTSWITH` - If the `text` is matched at the begining of the `target` the exclusion is true.
 * `EQUALS` or `EQUALS_IGNORECASE`.  - If the `text` is matched exactly in the `target` the exclusion is true.
