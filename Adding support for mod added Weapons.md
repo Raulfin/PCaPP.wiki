@@ -24,14 +24,14 @@ With that info open `Weapons.xml`.
 			<identifier>Weapon Type</identifier>
 			<substring>Weapon Name</substring>
 		</binding>
-3. If #5, #6 or #7 is true, create an entry in `reforge_exclusions`;
+3.`n1` If #5, #6 or #7 is true, create an entry in `reforge_exclusions`;
 
 		<exclusion>
 			<text>Info</text>
 			<target>NAME</target>
 			<type>CONTAINS</type>
 		</exclusion>
-What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*n1. The `<text>` is what the `<target>` checks for, and the `<type>` is how it is checked. `<type>` can be either;
+What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID`*`n2`. The `<text>` is what the `<target>` checks for, and the `<type>` is how it is checked. `<type>` can be either;
 * `CONTAINS` - If the `text` is matched anywhere in the `target` the exclusion is true.
 * `STARTSWITH` - If the `text` is matched at the begining of the `target` the exclusion is true.
 * `EQUALS` or `EQUALS_IGNORECASE`.  - If the `text` is matched exactly in the `target` the exclusion is true.
@@ -49,6 +49,6 @@ Using EDID for exclusions is almost always easier than using item names. Most mo
 Everything is case sensitive, except an `EQUALS_IGNORECASE` exclusion type.
 ***
 ### Notes
-**n1**`FORMID` is extremely rare and should almost never be used, I only use it for 1 item and only because the item had to be excluded and the name was the same as a common weapon. Anything submitted with a FormID check will need a very good reason and absolutely no other way of doing it.
+**n1**An Exclusion needs to be as exclusive as possible, EDID exclusions such as `Armor` or `Ench` will exclude nearly every Vanilla and DLC armor and cannot be used, most mods use a custom prefix, like Skyrim Immersive Creatures uses `00_` for everything, every EDID exclusion should be as long as possible, at least 4-5+ characters long, or 3+ characters long if it uses an underscore (_) near the start.
 
-An Exclusion needs to be as exclusive as possible, EDID exclusions such as `Armor` or `Ench` will exclude nearly every Vanilla and DLC armor and cannot be used, most mods use a custom prefix, like Skyrim Immersive Creatures uses `00_` for everything, every EDID exclusion should be as long as possible, at least 4-5+ characters long, or 3+ characters long if it uses an underscore (_) near the start.
+**n2**`FORMID` is extremely rare and should almost never be used, I only use it for 1 item and only because the item had to be excluded and the name was the same as a common weapon. Anything submitted with a FormID check will need a very good reason and absolutely no other way of doing it.
