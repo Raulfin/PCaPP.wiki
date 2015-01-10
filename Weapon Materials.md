@@ -1,4 +1,4 @@
-List of Materials that PaMa will recognize.
+List of Weapon Materials that PaMa will recognize.
 
 ###Weapon Materials
 ####Advanced Material Listings 
@@ -54,75 +54,75 @@ Identifier: Elven
 Identifier: ElvenHigh    
 
 ####Faction Material Listings
-Identifier: Stormcloak
-Identifier: Imperial
-Identifier: Dawnguard
-Identifier: Dawnguard Rune
-Identifier: Blades
-Identifier: Skyforge
-Identifier: Nightingale
+Identifier: Stormcloak  
+Identifier: Imperial  
+Identifier: Dawnguard  
+Identifier: Dawnguard Rune  
+Identifier: Blades  
+Identifier: Skyforge  
+Identifier: Nightingale  
 
 ####Falmer Material Listings
-Identifier: Falmer
-Identifier: FalmerHigh    
+Identifier: Falmer  
+Identifier: FalmerHigh  
 
 ####Forsworn Material Listings
-Identifier: Forsworn
-Identifier: ForswornHigh    
+Identifier: Forsworn  
+Identifier: ForswornHigh  
 
 ####Glass Material Listings
-Identifier: GlassLow
-Identifier: Glass
-Identifier: GlassHigh    
+Identifier: GlassLow  
+Identifier: Glass  
+Identifier: GlassHigh  
 
 ####Gold Material Listings
-Identifier: Gold
-Identifier: GoldHigh    
+Identifier: Gold  
+Identifier: GoldHigh  
 
 ####Horker Material Listings
-Identifier: HorkerL
-Identifier: HorkerH
+Identifier: HorkerL  
+Identifier: HorkerH  
 
 ####Iron Material Listings
-Identifier: IronClutter
-Identifier: IronLow
-Identifier: Iron
+Identifier: IronClutter  
+Identifier: IronLow  
+Identifier: Iron  
 Identifier: IronHigh  
 
 ####Orcish Material Listings
-Identifier: OrcishLow
-Identifier: Orcish
+Identifier: OrcishLow  
+Identifier: Orcish  
 Identifier: OrcishHigh  
 
 ####None Material Listings
 Identifier: None  
-Identifier: NoneHigh    
-Identifier: Death (Giant weapons only)
+Identifier: NoneHigh  
+Identifier: Death (Giant weapons only)  
 
 ####Nord Material Listings
-Identifier: NordLow
-Identifier: Nord
-Identifier: NordHigh    
+Identifier: NordLow  
+Identifier: Nord  
+Identifier: NordHigh  
 
 ####Silver Material Listings
-Identifier: Silver
+Identifier: Silver  
 Identifier: SilverHigh  
-Identifier: RSilver
-Identifier: RSilverHigh    
+Identifier: RSilver  
+Identifier: RSilverHigh  
 
 ####Stalhrim Material Listings
-Identifier: StalhrimLow
-Identifier: Stalhrim
-Identifier: StalhrimHigh    
+Identifier: StalhrimLow  
+Identifier: Stalhrim  
+Identifier: StalhrimHigh  
 
 ####Steel Material Listings
-Identifier: SteelLow
-Identifier: Steel
+Identifier: SteelLow  
+Identifier: Steel  
 Identifier: SteelHigh  
 
 ####Wood Material Listings
-Identifier: Wood
+Identifier: Wood  
 Identifier: WoodHigh  
-Identifier: Oakwood
-Identifier: Ashwood 
-Identifier: Strongwood
+Identifier: Oakwood  
+Identifier: Ashwood  
+Identifier: Strongwood  
