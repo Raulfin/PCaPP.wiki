@@ -28,7 +28,7 @@ Identifier: DaedricHigh
 
 ####Dragon Material Listings 
 Identifier: Dragonscale  
-Identifier: DragonscaleHigh 
+Identifier: DragonscaleHigh  
 Identifier: Dragonplate  
 Identifier: DragonplateHigh  
 
@@ -45,12 +45,12 @@ Identifier: DwarvenHigh
 
 ####Ebony Material Listings
 Identifier: EbonyLow  
-Identifier: Ebony
+Identifier: Ebony  
 Identifier: EbonyHigh  
 
 ####Elven Material Listings
-Identifier: ElvenLow
-Identifier: Elven
+Identifier: ElvenLow  
+Identifier: Elven  
 Identifier: ElvenHigh    
 
 ####Faction Material Listings
@@ -107,8 +107,8 @@ Identifier: NordHigh
 ####Silver Material Listings
 Identifier: Silver  
 Identifier: SilverHigh  
-Identifier: RSilver  
-Identifier: RSilverHigh  
+Identifier: RSilver (This material requires the Refined Silver Perk)  
+Identifier: RSilverHigh (This material requires the Refined Silver Perk)  
 
 ####Stalhrim Material Listings
 Identifier: StalhrimLow  
