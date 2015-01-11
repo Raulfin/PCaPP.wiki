@@ -9,7 +9,7 @@ To add support for a weapon, the following information is needed, it can all be 
 7. Determine if the weapon is a Hero item or an Alternate item. Hero items are things like Aela's Shield, Conan's Sword, Andúril, etc. alternate items are things like Super Cool Sword. Hero = True, Alternate = False
 8. Should random enchanted versions be made. Hero = False, Alternate = True
 9. Should it be distributed. If the original mod already distributes the items, they should be excluded from further distribution. Hero = False, Alternate = True
-10. Remember that everything below is case-sensitive, steel != Steel
+10. Remember that everything below is case-sensitive, steel != Steel, and that entries should be as exclusive as possible.
 
 With that info open `Weapons.xml`.
 
