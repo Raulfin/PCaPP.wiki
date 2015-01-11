@@ -1,4 +1,4 @@
-The same as weapons, just there is no `Armor Type`.
+The same as [[weapons|Adding support for mod added Weapons]], just there is no `Armor Type`.
 
 ## Notes
 1. Any armor with a clothing keyword will be ignored.
