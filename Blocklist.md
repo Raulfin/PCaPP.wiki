@@ -1,2 +1,3 @@
-The `Blocklist` is used to stop PaMa from importing certain mod files. Some files are blocked because they contain no data that needs patching, such as Convenient horses, or the mod may contain records that PaMa is unable to parse, such as any mod made by SNIP.  
-Some mods, like Convenient horses, may contain appropriate record types such as Armor but have no records that actually need to be patched, blocking them from being imported will save time and memory.
+The `Blocklist` is used to stop PaMa from importing certain mod files. Some files are blocked because they contain no data that needs patching or the mod may contain records that PaMa is unable to parse, such as any mod made by SNIP.  
+
+Some mods, like Convenient horses, may contain appropriate record types such as Armor but have no records that actually need to be patched, blocking them from being imported will save patch time and memory.
