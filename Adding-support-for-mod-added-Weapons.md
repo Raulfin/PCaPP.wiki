@@ -52,4 +52,4 @@ Everything is case sensitive, except an `EQUALS_IGNORECASE` exclusion type.
 ### Notes
 **n1**An Exclusion needs to be as exclusive as possible, EDID exclusions such as `Armor` or `Ench` will exclude nearly every Vanilla and DLC armor and cannot be used, most mods use a custom prefix, like Skyrim Immersive Creatures uses `00_` for everything, every EDID exclusion should be as long as possible, at least 4-5+ characters long, or 3+ characters long if it uses an underscore (_) near the start.
 
-**n2**`FORMID` is extremely rare and should almost never be used, I only use it for 1 item and only because the item had to be excluded and the name was the same as a common weapon. Anything submitted with a FormID check will need a very good reason and absolutely no other way of doing it.
+**n2**`FORMID` is extremely rare and should almost never be used, I only use it for 1 item from `Skyrim.esm` and only because the item had to be excluded and the name was the same as a common weapon. Anything submitted with a FormID check will need a very good reason and absolutely no other way of doing it.
