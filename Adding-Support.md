@@ -5,3 +5,4 @@ These pages describe in detail how, where, when and what to add to the XMLs to a
 * [[Adding support for mod added Enchantments]]
 * [[Adding support for mod added Spells]]
 * [[Adding support for mod added Weapons]]
+* [[Patch creation for Magic Mods]]
