@@ -1,5 +1,7 @@
 ##Making a PerMa patch for Magic Mods:  
-`WIP: r3`
+`WIP: r3`  
+This is currently a bit disjointed, but after I get all the info in place I'll clean it up a bit.  
+Perk conditions are built into the MGEF to make it a bit easier.
 
 ###Conjuration: (Bound Weapons)
 THe following effects should be placed on the Bound Weapons Object Effect.  
@@ -49,7 +51,7 @@ Con: `Target Has Perk == 1`
 `xMACONChaoticBinding1 "Chaotic Binding" [PERK:041C912A]`  
 
 ***
-Spells should have the proper `xMASNESpellSneak` MGEF added with 0 area, duration and magnitude.  
+Spells should have the proper `xMASNESpellSneak` MGEF added with 0 area, duration and magnitude.   
 ***
 Fire spells should have the proper `xMADESConflagrationEffect`, `xMADESFocusTheElementalistEffect`, `xMADESSigilOfFlameEffect`, `xMADESCradleOfFireEffect` MGEF added.  
 
