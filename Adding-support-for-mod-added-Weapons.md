@@ -4,28 +4,29 @@ To add support for a weapon, the following information is needed, it can all be 
 2. Weapon EDID.
 3. Weapon Material. Check the keyword on the weapon.
 4. Weapon Type. Sword, Greatsword, Katana etc.
-5. Is the Weapon Enchanted.
-6. Is the Weapon required 'by' ANY quest. Quest reward weapons generally are not required for a quest. Some are a bit odd though, like Nettlebane.
-7. Determine if the weapon is a Hero item or an Alternate item. Hero items are things like Aela's Shield, Conan's Sword, Andúril, etc. alternate items are things like Super Cool Sword. Hero = True, Alternate = False
-8. Should random enchanted versions be made. Hero = False, Alternate = True
-9. Should it be distributed. If the original mod already distributes the items, they should be excluded from further distribution. Hero = False, Alternate = True
-10. Remember that everything below is case-sensitive, steel != Steel, and that entries should be as exclusive as possible, if the weapons name is `Bucklebury Ferry Guards Dagger` don't bind it as `Buck`.
+5. Does the weapon have a `Template Item` set?
+6. Is the Weapon Enchanted.
+7. Is the Weapon required 'by' ANY quest. Quest reward weapons generally are not required for a quest. Some are a bit odd though, like Nettlebane.
+8. Determine if the weapon is a Hero item or an Alternate item. Hero items are things like Aela's Shield, Conan's Sword, Andúril, etc. alternate items are things like Super Cool Sword. Hero = True, Alternate = False
+9. Should random enchanted versions be made. Hero = False, Alternate = True
+10. Should it be distributed. If the original mod already distributes the items, they should be excluded from further distribution. Hero = False, Alternate = True
+11. Remember that everything below is case-sensitive, steel != Steel, and that entries should be as exclusive as possible, if the weapons name is `Bucklebury Ferry Guards Dagger` don't bind it as `Buck`.
 
 With that info open `Weapons.xml`.
 
-1. Create an entry in `weapon_material_bindings`;
+1. If #5 is false, create an entry in `weapon_material_bindings`;
 
 		 <binding>
 			<identifier>Material</identifier>
 			<substring>Weapon Name</substring>
 		</binding>
-2. Create an entry in `weapon_type_bindings`;
+2. If #5 is false and the weapon name does not contain a common weapon type, create an entry in `weapon_type_bindings`;
 
 		<binding>
 			<identifier>Weapon Type</identifier>
 			<substring>Weapon Name</substring>
 		</binding>
-3.[n1](https://github.com/Raulfin/PCaPP/wiki/Adding-support-for-mod-added-Weapons#notes) If #5, #6 or #7 is true, create an entry in `reforge_exclusions`;
+3. [n1](https://github.com/Raulfin/PCaPP/wiki/Adding-support-for-mod-added-Weapons#notes) If #6, #7 or #8 is true, create an entry in `reforge_exclusions`;
 
 		<exclusion>
 			<text>Info</text>
@@ -38,7 +39,7 @@ What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID` [n2](h
 * `EQUALS` or `EQUALS_IGNORECASE`.  - If the `text` is matched exactly in the `target` the exclusion is true.
 
 
-4. If #5 or #8 is false and #6 or #7 is true, open `Enchanting.xml` and create an entry in `enchantment_weapon_exclusions`
+4. If #6 or #9 is false and #7 or #8 is true, open `Enchanting.xml` and create an entry in `enchantment_weapon_exclusions`
 
 5. If #9 is false open `LeveledLists.xml` and create an entry in `distribution_exclusions_weapon`. If the item is enchanted put it in the `distribution_exclusions_weapon_enchanted` section, otherwise put it in the `distribution_exclusions_weapon_regular` section.
 
