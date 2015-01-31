@@ -41,7 +41,7 @@ What goes here can vary, the `<target>` can be `NAME`, `EDID` or `FORMID` [n2](h
 
 4. If #6 or #9 is false and #7 or #8 is true, open `Enchanting.xml` and create an entry in `enchantment_weapon_exclusions`
 
-5. If #9 is false open `LeveledLists.xml` and create an entry in `distribution_exclusions_weapon`. If the item is enchanted put it in the `distribution_exclusions_weapon_enchanted` section, otherwise put it in the `distribution_exclusions_weapon_regular` section.
+5. If #9 is false open `LeveledLists.xml` and create an entry in `distribution_exclusions_weapon`. If the item is enchanted put it in the `distribution_exclusions_weapon_enchanted` subsection, otherwise put it in the `distribution_exclusions_weapon_regular` subsection.
 
 6. Do this for each weapon in the mod.
 
