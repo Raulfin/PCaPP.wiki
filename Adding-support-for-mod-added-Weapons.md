@@ -20,7 +20,7 @@ With that info open `Weapons.xml`.
 			<identifier>Material</identifier>
 			<substring>Weapon Name</substring>
 		</binding>
-2. If #5 is false and the weapon name does not contain a common weapon type, create an entry in `weapon_type_bindings`;
+2. If #5 is false and the weapon name does not contain a [[common weapon type|Weapon Types]], create an entry in `weapon_type_bindings`;
 
 		<binding>
 			<identifier>Weapon Type</identifier>
