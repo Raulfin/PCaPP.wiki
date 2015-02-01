@@ -1,9 +1,7 @@
 ##Making a PerMa patch for Magic Mods `WIP: r3`
 
-[[Part 1: Conjuration|Patch creation for Magic Mods\Conjuration]]  
-Part 2: Destruction  
+[[Patch creation for Magic Mods]]
 ***
-
 This is currently a bit disjointed, but after I get all the info in place I'll clean it up a bit.  
 Perk conditions are built into the MGEF to make it a bit easier.
 
