@@ -116,7 +116,7 @@ For use on spells that deal direct damage.
 ####Pristine Frost
 `xMADESPristineFrostEffectCloakConcAimed "PristineFrost ConcAimed" [MGEF:XX646E8A]`  
 `xMADESPristineFrostEffectConcAimed "PristineFrost ConcAimed" [MGEF:XX0F44B3]`  
-`xMADESPristineFrostEffectFFAimedArea10 "SheerCold FFAimedArea10" [MGEF:041404B3]`  
+`xMADESPristineFrostEffectFFAimed "SheerCold FFAimed" [MGEF:040F44B4]`  
 `xMADESPristineFrostEffectFFAimedArea10 "SheerCold FFAimedArea10" [MGEF:041404B3]`  
 `xMADESPristineFrostEffectFFAimedArea15 "SheerCold FFAimedArea15" [MGEF:040F44B5]`  
 `xMADESPristineFrostEffectFFTargetActor "SheerCold FFTargetActor" [MGEF:040F44B6]`  
