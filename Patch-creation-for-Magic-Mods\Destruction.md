@@ -1,6 +1,6 @@
 ##Making a PerMa patch for Magic Mods `WIP: r3`
 
-[[Part 1: Conjuration|Patch creation for Magic Mods]]  
+[[Part 1: Conjuration|Patch creation for Magic Mods\Conjuration]]  
 Part 2: Destruction  
 ***
 
