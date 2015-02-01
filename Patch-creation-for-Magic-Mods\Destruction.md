@@ -1,4 +1,5 @@
-##Making a PerMa patch for Magic Mods `WIP: r3`
+##Making a PerMa patch for Magic Mods
+`WIP: r3`
 
 [[Patch creation for Magic Mods]]
 ***
