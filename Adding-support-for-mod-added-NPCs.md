@@ -1,4 +1,4 @@
-To add exclusions for an NPC, the following information is needed, it can all be found in the mods esp. Excluding an NPC will block it from using all PerMa combat logic, NPCs should almost never be excluded unless the Combat Logic is causing issues. Currently only `Chickens`, a few types of `Spriggans` and NPCs added by `3DNPC` are excluded. The only race currently excluded is the `Manakin` race.
+To add exclusions for an NPC, the following information is needed, it can all be found in the mods esp. Excluding an NPC will block it from using all PerMa combat logic, NPCs should almost never be excluded unless the Combat Logic is causing issues. Currently only `Chickens`, a few types of `Spriggans` and some NPCs added by `3DNPC` are excluded. The only race currently excluded is the `Manakin` race.
 
 1. NPC Name.
 2. NPC EDID.
