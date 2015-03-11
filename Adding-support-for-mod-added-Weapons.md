@@ -9,7 +9,7 @@ To add support for a weapon, the following information is needed, it can all be 
 7. Is the Weapon required 'by' ANY quest. Quest reward weapons generally are not required for a quest. Some are a bit odd though, like Nettlebane.
 8. Determine if the weapon is a Hero item or an Alternate item. Hero items are things like Aela's Shield, Conan's Sword, Andúril, etc. alternate items are things like Super Cool Sword. Hero = True, Alternate = False
 9. Should random enchanted versions be made. Hero = False, Alternate = True
-10. Should it be distributed. If the original mod already distributes the items, they should be excluded from further distribution. Hero = False, Alternate = True
+10. Should it be distributed. If the original mod already distributes the items, they should be excluded from further distribution. If the original mod already distributes the items but if random enchanted variants are being made the variants should be distributed. Hero = False, Alternate = True
 11. Remember that everything below is case-sensitive, steel != Steel, and that entries should be as exclusive as possible, if the weapons name is `Bucklebury Ferry Guards Dagger` don't bind it as `Buck`.
 
 With that info open `Weapons.xml`.
