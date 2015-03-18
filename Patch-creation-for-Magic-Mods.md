@@ -11,5 +11,5 @@ This section will describe FormLists (FLST) used by PerMa and what each does.
 `xMAFormListConcentrationSpells` should be left empty.  
 `xMAFormListPlayerShoutSpells` is for the spells attached to Shouts the player can use.  
 `xMAFormListShoutsDragon` is for the spells attached to Shouts Dragons use.  
-`xMAFormListSpellsAlteration` `xMAFormListSpellsConjuration` `xMAFormListSpellsDestruction` `xMAFormListSpellsIllusion` and `xMAFormListSpellsRestoration` should be left empty, they are filled in-game.  
+`xMAFormListSpellsAlteration` `xMAFormListSpellsConjuration` `xMAFormListSpellsDestruction` `xMAFormListSpellsIllusion` and `xMAFormListSpellsRestoration` should be left empty, they are filled by PatchusMaxamus.  
 The remaining spell FLSTs, `xMAFormListSpell<Skill><Rank>` (`xMAFormListSpellConjurationAdept` etc.) are used by the Studies perks when taken to give the player a new spell. Spells should only be added to these lists if they are intended for use by the player, and are not quest rewards.
