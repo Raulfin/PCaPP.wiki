@@ -3,6 +3,7 @@ The same as [[weapons|Adding support for mod added Weapons]], just there is no `
 ## Notes
 1. Any armor with a clothing keyword will be ignored.
 2. Any armor that is Male or Female only should not be distributed, or have Enchanted versions made.
+3. Any armor with the _ArmorMaterialElvenGilded_ keyword should use the _ElvenHigh_ binding unless the armors name has _Gilded_ in it.
 
 ***
 ## Tips
