@@ -1,4 +1,4 @@
-Certain perks allow you to craft various items. Currently this is just a copy/paste of what's in the documentation, will add more info when I can.
+Certain perks allow you to craft various items. Currently this is mostly a copy/paste of what's in the documentation, some additional info has been added that was missing from some descriptions. Will also split it into separate pages for each skill so you don't have to scan through the pile of Alchemy stuff to find the Animunculi info.
 
 ##Alchemy
 ###Adhesive Explosives
