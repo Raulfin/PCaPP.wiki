@@ -149,4 +149,32 @@ Ingredients for one "Camouflage Tincture": 5 Thistle Branch, 5 Tundra Cotton, 2 
 2- Unlock rope, lightsource, noisemaker, oil, fire, water arrow creafting recipes at forges.  
 Ingredients for 10 Arrows: 1 Leather Strips, 1 Torchbug Thorax, 20 Arrows  
 Ingredients for 12 Arrows: 1 Leather Strips, 1 Torchbug Thorax, 20 Arrows, rank 1 Skilled Enhancer perk  
-Ingredients for 14 Arrows: 1 Leather Strips, 1 Torchbug Thorax, 20 Arrows, rank 2 Skilled Enhancer perk 
+Ingredients for 14 Arrows: 1 Leather Strips, 1 Torchbug Thorax, 20 Arrows, rank 2 Skilled Enhancer perk
+
+##Dextarity
+###Inventor (30/45/60)
+1- Unlocks recipes for "Finger Trap" and "Semiconductive Device" at the forge.  
+When a Finger Trap is placed on a NPC via reverse pickpocketing, the NPC has a 30% chance to be staggered once he starts attacking. If this effect kicks in, the Finger Trap has a 50% chance to break. 
+
+When placed on a dwemer machine via reverse pickpocketing, the Semiconductive Device completely disables the device for 10 seconds once it starts moving, and is consumed in the process.
+
+Recipe for 1 Finger Trap: 1 lockpick, 1 leather strip, 1 steel ingot  
+Recipe for 1 Semiconductive Device: 1 iron ingot, 1 void salts
+	
+2- Unlocks recipe for "Tripwire Bond" at the tanning rack. Unlocks recipe for "Spike Powder" at the forge.  
+When a Tripwire Bond is placed on a NPC via reverse pickpocketing, the NPC will stumble as soon as he starts moving. Has a 70% chance of breaking when this effect kicks in.
+
+Whenever the NPC with spike powder in his inventory initiates an attack, he loses 5% of his current Health. The placed spike powder is consumed as soon as the first attack is initiated. Note that a single Spike Powder lasts until the target dies.
+
+Recipe for 1 Tripwire Bond: 1 linen wrap, 2 leather strip  
+Recipe for 1 Spike Powder: 1 iron ingot, 1 bone meal
+	
+3- Unlocks recipes for "Spellbomb" and "Oil Container" at the forge.  
+When a Spellbomb is placed on a NPC via reverse pickpicketing, the NPC will be struck to the ground and lose half of his current Magicka as soon as he casts a spell. Consumed when triggered.
+
+As soon as an Oil Container is placed on a NPC via reverse pickpocketing, the NPC will continuously leave oil puddles behind. Oil puddles explode when hit with fire. If the NPC dies, the effect finishes. If the NPC is hit with a fire spell or explosion, the effect terminates and causes an instant explosion. Consumed instantly when placed.
+
+Recipe for 1 Spellbomb: 1 lesser or common soul gem, 1 ale, 1 torch  
+Recipe for 1 Oil Container: 1 empty wine bottle, 2 dwarven oil
+	
+Rules for all "Inventor" gadgets: Applying multiple of one type does not "stack". Adding five Finger Traps will only count as one when determining the stagger chance.  If one finger trap breaks, the remaining ones will not have any effect. You may collect them again and use them on another target. However, multiple different gadgets placed on one actor do stack.
