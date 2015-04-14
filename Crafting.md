@@ -5,7 +5,36 @@ Certain perks allow you to craft various items. Currently this is just a copy/pa
 You can use crafted or bought alembics from your inventory to do alchemy anywhere. Unlocks craftable alembics at the forge.  
 Ingredients for "Alembic": 1 gold ingot, 1 steel ingot, two malachite, two silver ingot
 
-###Bolts and Arrows
+###Poison Burst (40)
+1- Unlocks the "Poisoned" missile enhancement at the forge. Poisoned arrows deal 3 damage per second over 30 seconds to all targets within a 150 unit radius.  
+Unlocks the recipes for "Bear Trap Paralysis Flask", "Bear Trap Poison Flask" and "Spikes Poison Flask" at the cooking pot.  
+These items may be used from the inventory to modify at least two (before "Skilled Enhancer") traps per use. If you have less traps than the maximum number of traps you may poison at once, all poisonable traps will be poisoned. "Bear Trap Paralysis Flask" turns regular Bear Traps into "Bear Trap - Paralysis". When triggered, this traps staggers all targets within a 18 feet radius and paralyses everyone within a 12 feet radius for 4 seconds. "Bear Trap Poison Flask" turns regular Bear Traps into "Bear Trap - Poison". When triggered, this trap deals poison damage to everyone within a 25 feet radius. The poison damage dealt is 10 * (1+(ALCHEMY_SKILL/100)) per second for 1 seconds. "Spikes Poison Flask" turns regular Spikes into "Spikes - Poison". When triggered, this spike deals just the same amount of damage as "Bear Trap - Poison", but it has no area of effect. However, spike traps can be triggered multiple times. When picked up, poisoned traps lose their poison and turn into regular traps.  
+Ingredients for "Bear Trap Poison Flask": 1 Ale, 1 Torch, 2 Firefly Thorax, 2 Death Bell  
+Ingredients for "Bear Trap Paralysis Flask": 1 Ale, 2 Firefly Thorax, 2 Imp Stool, 2 Death Bell  
+Ingredients for "Spikes Poison Flask": 1 Ale, 1 Jazbay Grapes, 2 Firefly Thorax, 2 Mora Tapinella
+
+###Elemental Bombard (60)
+1- Unlocks the "Fire", "Frost" and "Shock" missile enhancements at the forge. Arrows and bolts enhanced with elements deal 30 points of elemental damage on impact within a 20 feet radius.
+
+###Elemental Burst (35)
+1- Unlocks the "Fire", "Frost" and "Shock" bear trap enhancements at the forge.  
+Unlocks	recipes for "Chill Paste", "Thunder Paste" and "Flame Paste" at the cooking pot.
+
+Bear traps enhanced with elements deal 5 points of elemental damage per second for 5 second to every target within a 25 feet radius. Elemental traps have a 30% chance to break when triggered.
+
+Paste items act as poisons that deal elemental damage. Flame Paste deals 5 fire	damage per second for 6 seconds, Chill Paste deals 5 frost damage to Health and Stamina per second for 6 seconds, and Thunder Paste deals 5 shock damage to Health and Magicka per second for 6 seconds.  
+Ingredients for a "Bear Trap - Fire": 1 Bear Trap, 1 Ale, 2 Fire Salts, 4 Firefly Thorax  
+Ingredients for a "Bear Trap - Frost": 1 Bear Trap, 1 Ale, 2 Frost Salts, 4 Firefly Thorax  
+Ingredients for a "Bear Trap - Shock": 1 Bear Trap, 1 Ale, 2 Void Salts, 4 Firefly Thorax
+
+	Ingredients for 2 "Flame Paste": 2 Fire salts, 1 Ale, 2 Bone Meal, 1 Silverside
+		Perch
+	Ingredients for 2 "Chill Paste": 2 Frost salts, 1 Ale, 2 Bone Meal, 1 Abecean Longfin
+	Ingredients for 2 "Thunder Paste": 2 Void salts, 1 Ale, 2 Bone Meal, 1 River Betty
+
+###Poison Armor
+1- Unlocks the recipe for "Poison Phial" and grants the toggleable ability "Poison Armor". While "Poison Armor" is active and while you have Poison Phials in your inventory, each incoming melee hit, blocked or not, consumes a Poison Phial from your inventory and deals 10 * (1+(ALCHEMY_SKILL/100)) poison damage to the attacker.  
+Ingredients for 5 "Poison Phial": 1 Ale, 1 Death Bell, 2 Bone Meal, 2 Orange Dartwing
 
 ##Ranged Weaponry
 ###Advanced Missilecraft
